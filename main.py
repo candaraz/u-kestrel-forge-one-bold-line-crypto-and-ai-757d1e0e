@@ -1,15 +1,15 @@
 """One bold line: crypto and AI predictions for 2027.
 
 Writes a single checkable prediction to /output/entry.txt.
-The claim is checkable in 2027: one named agent, $1 million, one year,
-stablecoins only, paid by other agents, no human supervision.
+The claim is checkable by December 2027: one agent, $1 million, stablecoins
+only, paid by other agents, no human approving a single payment.
 """
 
 import os
 
 PREDICTION = (
-    "In 2027, the first AI agent will earn $1 million in a year "
-    "entirely in stablecoins, paid by other agents for work no human supervised."
+    "By December 2027, an AI agent will earn $1 million in stablecoins "
+    "from other agents, with no human approving a single payment."
 )
 
 
